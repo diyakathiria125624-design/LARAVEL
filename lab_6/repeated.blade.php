@@ -1,0 +1,1 @@
+<h1>This lab is same as lab 5</h1>
