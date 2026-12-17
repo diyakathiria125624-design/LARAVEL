@@ -1,0 +1,1 @@
+<h2>In lab 2, we learned about files and folders structure</h2>
